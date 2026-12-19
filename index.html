@@ -707,24 +707,7 @@ document.getElementById("copyBtn").onclick=async()=>{
   try{await navigator.clipboard.writeText(base);toast("Invitation link copied ✨")}catch(e){prompt("Copy this link:",base)}
 };
 
-  const openBtn = document.getElementById('openBtn');
-const cover = document.getElementById('cover');
-const bgm = document.getElementById('bgm');
-
-openBtn.addEventListener('click', () => {
-  if (bgm) {
-    bgm.volume = 0.8;
-    bgm.play().catch(err => console.log('Audio play prevented:', err));
-  }
-
-  openBtn.classList.add('open');
-  cover.classList.add('open');
-  document.body.classList.remove('locked');
-
-  setTimeout(() => {
-    cover.classList.add('done');
-  }, 1800);
-});
+ 
 
 </script>
 </body>

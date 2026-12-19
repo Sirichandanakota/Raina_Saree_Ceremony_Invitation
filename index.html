@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Raina's Saree Ceremony — You are invited</title>
+<title>Raina's Saree Ceremony Invitation💗</title>
 <meta name="description" content="Shruti & Chiru cordially invite you to the Saree Ceremony of their daughter Raina.">
 <meta name="theme-color" content="#F8C8DC">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -628,7 +628,8 @@ document.addEventListener("pointerdown",e=>{        // golden sparkle trail on e
 const bgm=document.getElementById("bgm"), musicBtn=document.getElementById("music");
 let musicOn=false;
 bgm.loop=true; bgm.volume=.75;
-bgm.addEventListener("ended",()=>{bgm.currentTime=0;if(musicOn)bgm.play().catch(()=>{})});   // safety net for the loop
+bgm.addEventListener("ended",()=>{bgm.currentTime=0;if(musicOn)bgm.play().catch(()=>{})});   
+   // safety net for the loop
 function startMusic(){const p=bgm.play();if(p&&p.catch)p.catch(()=>{});musicOn=true;musicBtn.classList.remove("muted")}
 function stopMusic(){bgm.pause();musicOn=false;musicBtn.classList.add("muted")}
 musicBtn.onclick=()=>musicOn?stopMusic():startMusic();

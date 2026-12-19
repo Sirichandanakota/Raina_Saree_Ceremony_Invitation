@@ -698,14 +698,22 @@ const bc=document.getElementById("blessCount");bc.textContent=blessings;
 function bless(){blessings++;bc.textContent=blessings;try{localStorage.setItem("raina-blessings",blessings)}catch(e){}buzz(25);burst(45);toast("Blessings sent to Raina 🌸")}
 document.getElementById("blessBtn").onclick=bless;document.getElementById("fab").onclick=bless;
 
-const base=location.origin+location.pathname;
-document.getElementById("whatsappBtn").onclick=()=>{
-  const e1=CONFIG.events[1],e2=CONFIG.events[2];
-  const msg=`🌸 You are cordially invited! 🌸\n\nShruti & Chiru invite you to the Saree Ceremony of our daughter *Raina*.\n\n📅 ${ord(e1.day)} — ${e1.title}, ${e1.lines[0][0]}\n📍 ${e1.query}\n\n📅 ${ord(e2.day)} — ${e2.title}, ${e2.lines[0][0]}\n📍 ${e2.query}\n\nOpen your invitation: ${base}`;
-  window.open("https://wa.me/?text="+encodeURIComponent(msg),"_blank","noopener");
+const base = location.origin + location.pathname;
+
+document.getElementById("whatsappBtn").onclick = () => {
+  window.open(
+    "https://wa.me/?text=" + encodeURIComponent(base),
+    "_blank"
+  );
 };
-document.getElementById("copyBtn").onclick=async()=>{
-  try{await navigator.clipboard.writeText(base);toast("Invitation link copied ✨")}catch(e){prompt("Copy this link:",base)}
+
+document.getElementById("copyBtn").onclick = async () => {
+  try {
+    await navigator.clipboard.writeText(base);
+    toast("Invitation link copied ✨");
+  } catch (e) {
+    prompt("Copy this link:", base);
+  }
 };
 
  

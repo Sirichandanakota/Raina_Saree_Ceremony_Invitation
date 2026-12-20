@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Raina's Saree Ceremony Invitation💗</title>
-<meta name="description" content="Shruti & Chiru cordially invite you to the Mangala snanam and Saree Ceremony of their daughter Raina.">
+<meta name="description" content="Shruti & Chiru cordially invite you to the Saree Ceremony of their daughter Raina.">
 <meta name="theme-color" content="#F8C8DC">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -130,7 +130,7 @@ main{padding:28px 12px 120px}
   border:1.5px solid rgba(201,162,39,.55);
   box-shadow:0 0 0 6px rgba(248,200,220,.4),0 24px 60px rgba(244,166,193,.45);
   display:flex;flex-direction:column;align-items:center;justify-content:center;padding:70px 26px 150px;
-    opacity:0;transform:scale(.98);transition:opacity 1s,transform 1s}
+  opacity:0;transform:scale(.98);transition:opacity 1s,transform 1s}
 .screen.in{opacity:1;transform:none}
 .screen>*{position:relative;z-index:2}
 .flora{position:absolute;z-index:1;pointer-events:none}
@@ -324,7 +324,7 @@ html{scroll-snap-type:y proximity}
   box-shadow:0 4px 12px rgba(201,162,39,.35);animation:bobdown 1.6s ease-in-out infinite}
 @keyframes bobdown{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
 .screen.in>.sdown.show{opacity:1;pointer-events:auto}
-   /* unfolded page shrinks to fit the phone screen, so the scroll-down arrow is always visible */
+/* unfolded page shrinks to fit the phone screen, so the scroll-down arrow is always visible */
 #s2{padding:40px 18px 64px}
 #s2 .scroll{width:min(310px,82vw)}
 #s2 .inv{font-size:clamp(.95rem,2.4svh,1.18rem);line-height:1.45;padding-top:4px}
@@ -333,7 +333,60 @@ html{scroll-snap-type:y proximity}
 #s2 .arch{width:auto;height:clamp(150px,29svh,262px);aspect-ratio:210/262;margin:8px auto;border-radius:50% 50% 14px 14px / 40% 40% 14px 14px}
 #s2 .hosted b{font-size:clamp(1.6rem,3.8svh,2.1rem)}
 #s2 .details{padding-bottom:10px}
-   /* arrow directly under the unfolded page (no gap) */
+/* pages 3 and 4 shrink to the same size as pages 1 and 2 */
+#s5{padding:40px 16px 64px;justify-content:center}
+#s5 h2{font-size:clamp(2rem,5svh,2.6rem);line-height:1.1}
+#s5 .eyebrow{margin:4px 0 clamp(8px,2svh,20px)!important;font-size:.6rem}
+#s5 .einv{padding:clamp(14px,2.6svh,28px) 14px clamp(14px,2.4svh,24px);margin-bottom:0}
+#s5 .einv .date{font-size:clamp(2.2rem,5.6svh,3.2rem)}
+#s5 .einv h4{margin:2px 0}
+#s5 .einv .slot{margin:clamp(6px,1.2svh,14px) 0}
+#s5 .einv .venue{margin:clamp(8px,1.6svh,18px) 0;padding:clamp(8px,1.4svh,14px) 0}
+#s5 .einv .actions{margin-top:clamp(8px,1.6svh,16px)!important}
+#s5 .einv .btn{padding:10px 20px;font-size:.8rem}
+
+#s5b{padding:40px 16px 64px;justify-content:center}
+#s5b h2{font-size:clamp(2rem,5svh,2.6rem);line-height:1.1}
+#s5b .eyebrow{margin:4px 0 clamp(8px,2svh,20px)!important;font-size:.6rem}
+#s5b .einv{padding:clamp(14px,2.6svh,28px) 14px clamp(14px,2.4svh,24px);margin-bottom:0}
+#s5b .einv .date{font-size:clamp(2.2rem,5.6svh,3.2rem)}
+#s5b .einv h4{margin:2px 0}
+#s5b .einv .slot{margin:clamp(6px,1.2svh,14px) 0}
+#s5b .einv .venue{margin:clamp(8px,1.6svh,18px) 0;padding:clamp(8px,1.4svh,14px) 0}
+#s5b .einv .actions{margin-top:clamp(8px,1.6svh,16px)!important}
+#s5b .einv .btn{padding:10px 20px;font-size:.8rem}
+
+/* Day 1 dress code on a single compact line */
+
+#s5 .dress{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin:clamp(4px,1svh,10px) 0 0}
+#s5 .dress .theme-label{font-size:.62rem}
+#s5 .dress .swatches{margin:0!important}
+#s5 .dress .swatches i{width:20px;height:20px}
+#s5 .dress .dname{font-size:1rem}
+
+/* Day 1 has extra content (Mehandi + dress code), so it is a little tighter to fit the same page size */
+#s5{padding:26px 16px 58px}
+#s5 h2{font-size:clamp(1.7rem,4.4svh,2.4rem)}
+#s5 .eyebrow{margin:2px 0 clamp(6px,1.4svh,14px)!important;font-size:.56rem}
+#s5 .einv{padding:clamp(10px,1.8svh,22px) 12px clamp(10px,1.8svh,20px)}
+#s5 .einv .tag{font-size:.58rem}
+#s5 .einv .date{font-size:clamp(1.9rem,4.6svh,2.8rem);line-height:1.05}
+#s5 .einv .wk{font-size:.66rem}
+#s5 .einv h4{font-size:.85rem;margin:0}
+#s5 .einv .slot{margin:clamp(4px,.9svh,12px) 0}
+#s5 .einv .slot b{font-size:.92rem}
+#s5 .einv .slot span{font-size:.84rem}
+#s5 .einv .venue{margin:clamp(6px,1.2svh,14px) 0;padding:clamp(6px,1svh,12px) 0;font-size:.86rem;line-height:1.4}
+#s5 .einv .actions{margin-top:clamp(6px,1.2svh,14px)!important}
+#s5 .einv .btn{padding:8px 18px;font-size:.78rem}
+
+#s6{padding:38px 16px 60px;justify-content:center}
+#s6 h2{font-size:clamp(1.7rem,4.4svh,2.4rem);line-height:1.1}
+#s6 .arch{width:auto;height:clamp(130px,31svh,300px);aspect-ratio:210/262;margin:clamp(6px,1.4svh,14px) auto;border-radius:50% 50% 14px 14px / 40% 40% 14px 14px}
+#s6>p{font-size:clamp(.95rem,2.2svh,1.1rem)!important;margin:0 0 clamp(8px,1.6svh,16px)!important}
+#s6 .count{margin:clamp(4px,1svh,10px) 0 clamp(8px,1.6svh,16px)}
+#s6 .thanks{margin-top:clamp(10px,2svh,22px);font-size:clamp(.95rem,2.2svh,1.2rem);line-height:1.35}
+/* arrow directly under the unfolded page (no gap) */
 #s2>.sdown{position:relative;left:auto;bottom:auto;margin:10px 0 0;transition:opacity .4s}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 </style>
@@ -560,20 +613,28 @@ html{scroll-snap-type:y proximity}
       <div class="rod"></div>
     </div>
     
-   <button class="sdown show" data-next="s5" aria-label="Scroll down"><span>Scroll down</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l6 6 6-6M6 13l6 6 6-6"/></svg></button>
+    <button class="sdown show" data-next="s5" aria-label="Scroll down"><span>Scroll down</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l6 6 6-6M6 13l6 6 6-6"/></svg></button>
   </section>
 
-  <!-- ================= CARD 3 · Celebrations (full invitations shown directly) ================= -->
+  <!-- ================= CARD 3 · Celebrations — Day 1 (Mangala Snanam & Mehandi) ================= -->
   <section class="screen wide" id="s5">
     <div class="lt lt1 float" style="bottom:-8px;left:-16px;width:130px"></div>
     <div class="lt lt3 float" style="bottom:-6px;right:-6px;width:105px;animation-delay:-3s"></div>
     <h2>Celebrations</h2>
     <div class="eyebrow" style="margin:6px 0 20px">Join us for both days</div>
-    <div id="events" style="width:100%"></div>
+    <div id="events1" style="width:100%"></div>
+    <button class="sdown show" data-next="s5b" aria-label="Scroll down"><span>Scroll down</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l6 6 6-6M6 13l6 6 6-6"/></svg></button>
+  </section>
+
+  <!-- ================= CARD 4 · Day 2 (its own page) ================= -->
+  <section class="screen wide" id="s5b">
+    <div class="lt lt1 float" style="bottom:-8px;left:-16px;width:130px"></div>
+    <div class="lt lt3 float" style="bottom:-6px;right:-6px;width:105px;animation-delay:-3s"></div>
+    <div id="events2" style="width:100%"></div>
     <button class="sdown show" data-next="s6" aria-label="Scroll down"><span>Scroll down</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l6 6 6-6M6 13l6 6 6-6"/></svg></button>
   </section>
 
-  <!-- ================= CARD 4 · Blessings & share ================= -->
+  <!-- ================= CARD 5 · Blessings ================= -->
   <section class="screen" id="s6">
     <div class="lt lt1 float" style="bottom:-8px;left:-16px;width:150px"></div>
     <div class="lt lt3 float" style="bottom:-6px;right:-6px;width:120px;animation-delay:-3s"></div>
@@ -582,6 +643,7 @@ html{scroll-snap-type:y proximity}
     <p style="font-family:var(--serif);font-style:italic;font-size:1.1rem;margin:2px 0 18px">Tap to shower her with lotus petals</p>
     <button class="btn pink glow" id="blessBtn">🌸 Shower Blessings</button>
     <div class="count"><b id="blessCount">0</b> blessings sent</div>
+    
     <div class="thanks">Your presence will make the occasion complete.<br>With love — Shruti &amp; Chiru</div>
   </section>
 </main>
@@ -737,8 +799,7 @@ document.querySelectorAll(".sdown").forEach(b=>b.addEventListener("click",()=>{
 /* =========================================================
    CELEBRATIONS — full invitations rendered directly
    ========================================================= */
-const evBox=document.getElementById("events");
-Object.values(CONFIG.events).forEach(ev=>{
+Object.entries(CONFIG.events).forEach(([n,ev])=>{
   const c=document.createElement("article"); c.className="einv"; c.style.setProperty("--c1",ev.c1);
   c.innerHTML=`<div class="tag">${ev.tag.toUpperCase()}</div>
     <div class="date">${ord(ev.day)}</div>
@@ -748,7 +809,7 @@ Object.values(CONFIG.events).forEach(ev=>{
     <div class="venue"><strong>VENUE</strong>${ev.venue}<br>${ev.area}</div>
     ${ev.dress?`<div class="dress"><div class="theme-label">Dress Code</div><div class="swatches" style="margin:8px 0 4px"><i style="background:${ev.dress.color}"></i></div><div class="dname">Only ${ev.dress.label}</div></div>`:""}
     <div class="actions" style="margin-top:16px"><a class="btn" target="_blank" rel="noopener" href="${mapUrl(ev.query)}">📍 View on Google Maps</a></div>`;
-  evBox.appendChild(c);
+  document.getElementById("events"+n).appendChild(c);
 });
 
 /* =========================================================
@@ -758,26 +819,6 @@ let blessings=0;try{blessings=parseInt(localStorage.getItem("raina-blessings")||
 const bc=document.getElementById("blessCount");bc.textContent=blessings;
 function bless(){blessings++;bc.textContent=blessings;try{localStorage.setItem("raina-blessings",blessings)}catch(e){}buzz(25);burst(45);toast("Blessings sent to Raina 🌸")}
 document.getElementById("blessBtn").onclick=bless;document.getElementById("fab").onclick=bless;
-
-const base = location.origin + location.pathname;
-
-document.getElementById("whatsappBtn").onclick = () => {
-  window.open(
-    "https://wa.me/?text=" + encodeURIComponent(base),
-    "_blank"
-  );
-};
-
-document.getElementById("copyBtn").onclick = async () => {
-  try {
-    await navigator.clipboard.writeText(base);
-    toast("Invitation link copied ✨");
-  } catch (e) {
-    prompt("Copy this link:", base);
-  }
-};
-
- 
 
 </script>
 </body>
